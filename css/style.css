@@ -1,0 +1,27 @@
+:root {
+    --bg-white : #f9f9f9;
+}
+
+.aa {
+    position: sticky;
+    top:0;
+    z-index: 1;
+}
+.s {
+    background: var(--bg-white);
+}
+
+.hover-img {
+    overflow: hidden;
+    transition: ease-in-out 0.3s;
+}
+.hover-img img:hover {
+    transform: scale(1.1);
+    transition: ease-in-out 0.3s;
+    
+
+}
+.f
+{
+    text-align: center;
+}
